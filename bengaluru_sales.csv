@@ -1,0 +1,5 @@
+order_id,customer_name,city,product,category,quantity,price,status,discount
+1,Asha,Bengaluru,Laptop,Electronics,2,55000.0,Delivered,10.0
+3,Priya,Bengaluru,Chair,Furniture,4,3000.0,Pending,
+6,Kiran,Bengaluru,Laptop,Electronics,1,60000.0,Delivered,12.0
+9,Neha,Bengaluru,Table,Furniture,1,8000.0,Pending,10.0
