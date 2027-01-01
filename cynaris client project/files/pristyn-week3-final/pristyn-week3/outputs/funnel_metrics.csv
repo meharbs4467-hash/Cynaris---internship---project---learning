@@ -1,0 +1,4 @@
+stage,appointments,drop_off_%,from_booked_%
+Appointment booked,2000,,100.0
+Attended,1676,16.2,83.8
+Consultation recorded,1676,0.0,83.8

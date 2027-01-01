@@ -1,0 +1,30 @@
+segment,value,appointments,no_show_%
+specialty,Cardiology,253,9.5
+specialty,Dermatology,259,20.5
+specialty,ENT,254,17.7
+specialty,General Medicine,240,22.5
+specialty,Gynecology,242,9.5
+specialty,Ophthalmology,281,19.9
+specialty,Orthopedics,246,12.6
+specialty,Pediatrics,225,16.9
+department,Emergency,539,18.0
+department,OPD,461,14.8
+department,Specialist Clinic,469,15.6
+department,Wellness Center,531,16.2
+insurance_type,Corporate,498,15.5
+insurance_type,Government,511,15.9
+insurance_type,Private,483,15.7
+insurance_type,Self-pay,508,17.7
+patient_age_group,0-18,428,19.2
+patient_age_group,19-35,379,18.2
+patient_age_group,36-50,408,14.5
+patient_age_group,51-65,401,13.2
+patient_age_group,65+,384,15.9
+reason,Acute illness,406,15.0
+reason,Chronic disease management,374,13.9
+reason,Follow-up,410,17.1
+reason,Preventive screening,425,17.4
+reason,Routine checkup,385,17.4
+lead_time,0-2 days,302,14.9
+lead_time,3-7,713,16.3
+lead_time,8-14,985,16.5
