@@ -1,0 +1,6 @@
+check,rows
+rows_occupied_beds_over_total,175
+rows_icu_occupied_over_total,175
+rows_surgeries_completed_over_scheduled,182
+attended_with_zero_consultation,0
+no_show_with_consultation_time,0
